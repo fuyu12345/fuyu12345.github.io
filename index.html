@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Yu Fu · AI Agents and Recursive Self-Improvement</title>
+  <meta name="description" content="Yu Fu, PhD student at Zhejiang University and a member of C3I at Tsinghua University. Research on AI agents and recursive self-improvement.">
+  <meta name="author" content="Yu Fu">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="canonical" href="https://fuyu12345.github.io/">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Yu Fu · Research">
+  <meta property="og:description" content="AI agents and recursive self-improvement at Zhejiang University, Tsinghua C3I and Frontis.AI.">
+  <meta property="og:image" content="https://fuyu12345.github.io/assets/yu-fu.jpg">
+  <meta property="og:url" content="https://fuyu12345.github.io/">
+  <link rel="icon" href="assets/monogram.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script>try { if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark' } catch {}</script>
+  <script src="page.js" defer></script>
+</head>
+<body id="about">
+  <svg width="0" height="0" class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="icon-mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="icon-linkedin" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" fill-rule="evenodd" d="M4 1.5h16A2.5 2.5 0 0 1 22.5 4v16a2.5 2.5 0 0 1-2.5 2.5H4A2.5 2.5 0 0 1 1.5 20V4A2.5 2.5 0 0 1 4 1.5Zm.9 8v9.8h3V9.5Zm1.5-5.1a1.75 1.75 0 1 0 0 3.5 1.75 1.75 0 0 0 0-3.5Zm4 5.1v9.8h3v-4.9c0-1.5.5-2.5 1.9-2.5 1.5 0 1.6 1.1 1.6 2.5v4.9h3v-5.6c0-2.7-1-4.5-3.8-4.5-1.5 0-2.4.8-2.9 1.6V9.5Z"/></symbol>
+    <symbol id="icon-moon" viewBox="0 0 24 24"><path d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/></symbol>
+    <symbol id="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4.2 4.2l1.4 1.4m12.8 12.8 1.4 1.4M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4"/></symbol>
+    <symbol id="icon-paper" viewBox="0 0 24 24"><path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM13 2v7h7M8 13h8M8 17h6"/></symbol>
+    <symbol id="icon-code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></symbol>
+    <symbol id="icon-project" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2q-9 10 0 20Q21 12 12 2Z"/></symbol>
+    <symbol id="icon-books" viewBox="0 0 24 24"><path d="M3 4h4v16H3zM10 4v16m3-15 4-1 4 15-4 1Z"/></symbol>
+    <symbol id="icon-quote" viewBox="0 0 24 24"><path d="M3 13q0-7 7-9v3q-4 1-4 5h4v7H3zM14 13q0-7 7-9v3q-4 1-4 5h4v7h-7z"/></symbol>
+    <symbol id="icon-up" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+    <symbol id="icon-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V5a2 2 0 0 1 2-2h9a1 1 0 0 1 1 1v1"/></symbol>
+    <symbol id="icon-expand" viewBox="0 0 24 24"><path d="M14 4h6v6M10 20H4v-6m16-10-7 7m-9 9 7-7"/></symbol>
+  </svg>
+  <a href="#main" class="skip">Skip to content</a>
+  <header>
+    <div class="wrap top">
+      <a href="#about" class="brand" aria-label="Yu Fu, home"><img src="assets/monogram.svg" width="60" height="41" alt=""></a>
+      <nav aria-label="Main">
+        <a href="#about" aria-current="location">About</a>
+        <a href="#publications">Publications</a>
+        <button type="button" id="theme" aria-label="Dark mode" aria-pressed="false" hidden><svg class="icon moon" aria-hidden="true"><use href="#icon-moon"/></svg><svg class="icon sun" aria-hidden="true"><use href="#icon-sun"/></svg></button>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+  <div class="wrap">
+    <section class="intro" aria-labelledby="name">
+      <h1 id="name">Yu Fu</h1>
+      <div class="bio">
+        <p>I’m a PhD student at <a href="https://www.zju.edu.cn/english/">Zhejiang University</a> and a member of <a href="https://c3i.ee.tsinghua.edu.cn/">C3I</a> at Tsinghua University, advised by Prof.&nbsp;<a href="https://scholar.google.com/citations?user=h3Nsz6YAAAAJ&amp;hl=en">Bowen Zhou</a> and Prof.&nbsp;<a href="https://scholar.google.com/citations?user=uZXQuYAAAAAJ&amp;hl=en">Ning Ding</a>.</p>
+        <p>I work on <strong>AI agents</strong> and <strong>recursive self-improvement (RSI)</strong>. I study how agents learn from both successful and failed experiments to decide what to try next.</p>
+        <p>I’m currently a research intern at Frontis.AI, supervised by Dr.&nbsp;<a href="https://scholar.google.com/citations?user=3RjM7L8AAAAJ&amp;hl=en">Kaiyan Zhang</a>. Previously, I worked under Prof.&nbsp;<a href="https://scholar.google.com/citations?user=wIE1tY4AAAAJ&amp;hl=en">Jun Wang</a> at Huawei’s Noah’s Ark Lab (Darwin Research Centre, London).</p>
+        <p>I earned my bachelor’s and master’s degrees, both with First Class Honours, at University College London <span class="dates">(2021–2025)</span>. I received the Fleming Prize for the best undergraduate research project.</p>
+      </div>
+      <div class="contact">
+        <a href="mailto:zczlyf7@ucl.ac.uk" aria-label="Email zczlyf7@ucl.ac.uk"><svg class="icon mail" aria-hidden="true"><use href="#icon-mail"/></svg><span class="long-email">zczlyf7@ucl.ac.uk</span><span class="short-email">Email</span></a>
+        <a href="https://www.linkedin.com/in/yu-fu-75831b374/"><svg class="icon linkedin" aria-hidden="true"><use href="#icon-linkedin"/></svg>LinkedIn</a>
+      </div>
+      <div class="portrait">
+        <a href="assets/yu-fu.jpg" aria-label="View full portrait of Yu Fu">
+          <img src="assets/yu-fu.jpg" width="1706" height="1279" fetchpriority="high" alt="Yu Fu by the sea">
+          <svg class="icon expand" aria-hidden="true"><use href="#icon-expand"/></svg>
+        </a>
+      </div>
+    </section>
+    <section id="publications" aria-labelledby="pub-heading">
+      <div class="section-heading">
+        <h2 id="pub-heading">Selected Publications</h2>
+        <div class="filter" role="group" aria-label="Filter publications" hidden>
+          <button type="button" value="all" aria-pressed="true">All</button>
+          <button type="button" value="first" aria-pressed="false">First author</button>
+        </div>
+      </div>
+      <p id="result" class="sr-only" role="status"></p>
+
+      <article id="discovery" class="publication" aria-labelledby="discovery-title">
+        <a href="https://arxiv.org/abs/2612.26017v1" class="figure" tabindex="-1" aria-hidden="true"><img src="assets/discovery.svg" width="192" height="116" alt="" loading="lazy"></a>
+        <div class="paper-content">
+          <h3 id="discovery-title"><a href="https://arxiv.org/abs/2612.26017v1">Evidence-Driven Discovery Loops for AI-Train-AI: From Trials to Better Decisions</a></h3>
+          <p class="authors"><strong>Yu&nbsp;Fu</strong>, Weizhi Wang, Che Jiang, Yuru Wang, Junlin Yang, Bowen Zhou, Kaiyan Zhang</p>
+          <div class="links">
+          <span class="venue conference">ICLR 2027</span>
+          <a href="https://arxiv.org/abs/2612.26017v1"><svg class="icon paper" aria-hidden="true"><use href="#icon-paper"/></svg>Paper</a>
+          <button class="cite" type="button" aria-haspopup="dialog" hidden><svg class="icon quote" aria-hidden="true"><use href="#icon-quote"/></svg>BibTeX</button>
+          </div>
+        </div>
+      </article>
+      <article id="openmle" class="publication" aria-labelledby="openmle-title">
+        <a href="https://arxiv.org/abs/2607.28568" class="figure" tabindex="-1" aria-hidden="true"><img src="assets/openmle.svg" width="192" height="116" alt="" loading="lazy"></a>
+        <div class="paper-content">
+          <h3 id="openmle-title"><a href="https://arxiv.org/abs/2607.28568">Frontis-MA1: Training an AI4AI Model towards Recursive Self-Improvement in Machine Learning Engineering</a></h3>
+          <p class="authors"><span class="short" hidden>Junlin Yang, Che Jiang, <strong>Yu&nbsp;Fu</strong>, Tianwei Luo, Can Ren, </span><span class="full" id="openmle-authors">Junlin Yang, Che Jiang, <strong>Yu&nbsp;Fu</strong>, Tianwei Luo, Can Ren, Weizhi Wang, Kaikai Zhao, Hongyi Liu, Yuxin Zuo, Yuru Wang, Yuchen Fan, Kai Tian, Zhenzhao Yuan, Xiaojian Lin, Li Sheng, Rushi Qiang, Guoli Jia, Xingtai Lv, Ermo Hua, Dianqiao Lei, Youbang Sun, Ning Ding, Bowen Zhou, Kaiyan Zhang</span>
+          <button type="button" class="expand-authors" hidden aria-controls="openmle-authors" aria-expanded="false">et al.</button></p>
+          <div class="links">
+          <span class="venue conference">ICLR 2027</span>
+          <a href="https://arxiv.org/abs/2607.28568"><svg class="icon paper" aria-hidden="true"><use href="#icon-paper"/></svg>Paper</a>
+          <a href="https://github.com/FrontisAI/OpenRSI"><svg class="icon code" aria-hidden="true"><use href="#icon-code"/></svg>Code</a>
+          <a href="https://frontisai.github.io/OpenRSI/"><svg class="icon project" aria-hidden="true"><use href="#icon-project"/></svg>OpenMLE</a>
+          <button class="cite" type="button" aria-haspopup="dialog" hidden><svg class="icon quote" aria-hidden="true"><use href="#icon-quote"/></svg>BibTeX</button>
+          </div>
+        </div>
+      </article>
+      <article id="overton" class="publication" aria-labelledby="overton-title">
+        <a href="https://arxiv.org/abs/2602.20759" class="figure" tabindex="-1" aria-hidden="true"><img src="assets/overton.svg" width="192" height="116" alt="" loading="lazy"></a>
+        <div class="paper-content">
+          <h3 id="overton-title"><a href="https://arxiv.org/abs/2602.20759">Overton Pluralistic Reinforcement Learning for Large Language Models</a></h3>
+          <p class="authors"><strong>Yu&nbsp;Fu</strong>, Seongho Son, Ilija Bogunovic</p>
+          <div class="links">
+          <span class="venue conference">COLM 2026</span>
+          <a href="https://arxiv.org/abs/2602.20759"><svg class="icon paper" aria-hidden="true"><use href="#icon-paper"/></svg>Paper</a>
+          <a href="https://github.com/fuyu12345/OPRL-LLM"><svg class="icon code" aria-hidden="true"><use href="#icon-code"/></svg>Code</a>
+          <a href="https://openreview.net/forum?id=6oO7WDHjgS"><svg class="icon paper" aria-hidden="true"><use href="#icon-paper"/></svg>OpenReview</a>
+          <button class="cite" type="button" aria-haspopup="dialog" hidden><svg class="icon quote" aria-hidden="true"><use href="#icon-quote"/></svg>BibTeX</button>
+          </div>
+        </div>
+      </article>
+      <article id="experience" class="publication" aria-labelledby="experience-title">
+        <a href="https://openreview.net/forum?id=IUltZSgLMm" class="figure" tabindex="-1" aria-hidden="true"><img src="assets/experience.svg" width="192" height="116" alt="" loading="lazy"></a>
+        <div class="paper-content">
+          <h3 id="experience-title"><a href="https://openreview.net/forum?id=IUltZSgLMm">Self-Improving Agents in the Era of Experience: A Survey of Self- to Meta-Evolution</a></h3>
+          <p class="authors"><span class="short" hidden>Che Jiang, Jincheng Zhong, <strong>Yu&nbsp;Fu</strong>, Kai Tian, Junlin Yang, </span><span class="full" id="experience-authors">Che Jiang, Jincheng Zhong, <strong>Yu&nbsp;Fu</strong>, Kai Tian, Junlin Yang, Kaikai Zhao, Yuchong Wang, Tianwei Luo, Weizhi Wang, Yuxin Zuo, Guoli Jia, Xingtai Lv, Dianqiao Lei, Sihang Zeng, Yuru Wang, Zhenzhao Yuan, Xinwei Long, Ermo Hua, Can Ren, Xin Jiang, Shulei Xie, Yuanchun Zheng, Youbang Sun, Biqing Qi, Ning Ding, Kaiyan Zhang, Bowen Zhou</span>
+          <button type="button" class="expand-authors" hidden aria-controls="experience-authors" aria-expanded="false">et al.</button></p>
+          <div class="links">
+          <span class="venue preprint">OpenReview 2026</span>
+          <a href="https://openreview.net/forum?id=IUltZSgLMm"><svg class="icon paper" aria-hidden="true"><use href="#icon-paper"/></svg>Paper</a>
+          <a href="https://frontisai.github.io/Awesome-Self-Improving-Agents/"><svg class="icon project" aria-hidden="true"><use href="#icon-project"/></svg>Project</a>
+          <a href="https://github.com/FrontisAI/Awesome-Self-Improving-Agents"><svg class="icon books" aria-hidden="true"><use href="#icon-books"/></svg>Reading list</a>
+          <button class="cite" type="button" aria-haspopup="dialog" hidden><svg class="icon quote" aria-hidden="true"><use href="#icon-quote"/></svg>BibTeX</button>
+          </div>
+        </div>
+      </article>
+      <article id="talent" class="publication" aria-labelledby="talent-title">
+        <a href="https://arxiv.org/abs/2604.22446" class="figure" tabindex="-1" aria-hidden="true"><img src="assets/talent.svg" width="192" height="116" alt="" loading="lazy"></a>
+        <div class="paper-content">
+          <h3 id="talent-title"><a href="https://arxiv.org/abs/2604.22446">From Skills to Talent: Organising Heterogeneous Agents as a Real-World Company</a></h3>
+          <p class="authors">Zhengxu Yu, <strong>Yu&nbsp;Fu</strong>, Zhiyuan He, Yuxuan Huang, Lee Ka Yiu, Meng Fang, Weilin Luo, Jun Wang</p>
+          <div class="links">
+          <span class="venue preprint">arXiv 2026</span>
+          <a href="https://arxiv.org/abs/2604.22446"><svg class="icon paper" aria-hidden="true"><use href="#icon-paper"/></svg>Paper</a>
+          <button class="cite" type="button" aria-haspopup="dialog" hidden><svg class="icon quote" aria-hidden="true"><use href="#icon-quote"/></svg>BibTeX</button>
+          </div>
+        </div>
+      </article>
+      <article id="reasoning" class="publication" aria-labelledby="reasoning-title">
+        <a href="https://arxiv.org/abs/2509.08827" class="figure" tabindex="-1" aria-hidden="true"><img src="assets/reasoning.svg" width="192" height="116" alt="" loading="lazy"></a>
+        <div class="paper-content">
+          <h3 id="reasoning-title"><a href="https://arxiv.org/abs/2509.08827">A Survey of Reinforcement Learning for Large Reasoning Models</a></h3>
+          <p class="authors"><span class="short" hidden>Kaiyan Zhang, Yuxin Zuo, Bingxiang He, …, <strong>Yu Fu</strong>, </span><span class="full" id="reasoning-authors">Kaiyan Zhang, Yuxin Zuo, Bingxiang He, Youbang Sun, Runze Liu, Che Jiang, Yuchen Fan, Kai Tian, Guoli Jia, Pengfei Li, <strong>Yu&nbsp;Fu</strong>, Xingtai Lv, Yuchen Zhang, Sihang Zeng, Shang Qu, Haozhan Li, Shijie Wang, Yuru Wang, Xinwei Long, Fangfu Liu, Xiang Xu, Jiaze Ma, Xuekai Zhu, Ermo Hua, Yihao Liu, Zonglin Li, Huayu Chen, Xiaoye Qu, Yafu Li, Weize Chen, Zhenzhao Yuan, Junqi Gao, Dong Li, Zhiyuan Ma, Ganqu Cui, Zhiyuan Liu, Biqing Qi, Ning Ding, Bowen Zhou</span>
+          <button type="button" class="expand-authors" hidden aria-controls="reasoning-authors" aria-expanded="false">et al.</button></p>
+          <div class="links">
+          <span class="venue preprint">arXiv 2025</span>
+          <a href="https://arxiv.org/abs/2509.08827"><svg class="icon paper" aria-hidden="true"><use href="#icon-paper"/></svg>Paper</a>
+          <a href="https://github.com/TsinghuaC3I/Awesome-RL-for-LRMs"><svg class="icon books" aria-hidden="true"><use href="#icon-books"/></svg>Reading list</a>
+          <button class="cite" type="button" aria-haspopup="dialog" hidden><svg class="icon quote" aria-hidden="true"><use href="#icon-quote"/></svg>BibTeX</button>
+          </div>
+        </div>
+      </article>
+      <article id="self-search" class="publication" aria-labelledby="self-search-title">
+        <a href="https://arxiv.org/abs/2508.10874" class="figure" tabindex="-1" aria-hidden="true"><img src="assets/self-search.svg" width="192" height="116" alt="" loading="lazy"></a>
+        <div class="paper-content">
+          <h3 id="self-search-title"><a href="https://arxiv.org/abs/2508.10874">SSRL: Self-Search Reinforcement Learning</a></h3>
+          <p class="authors"><span class="short" hidden>Yuchen Fan, Kaiyan Zhang, Heng Zhou, Yuxin Zuo, Yanxu Chen, <strong>Yu&nbsp;Fu</strong>, </span><span class="full" id="self-search-authors">Yuchen Fan, Kaiyan Zhang, Heng Zhou, Yuxin Zuo, Yanxu Chen, <strong>Yu&nbsp;Fu</strong>, Xinwei Long, Xuekai Zhu, Che Jiang, Yuchen Zhang, Li Kang, Gang Chen, Cheng Huang, Zhizhou He, Bingning Wang, Lei Bai, Ning Ding, Bowen Zhou</span>
+          <button type="button" class="expand-authors" hidden aria-controls="self-search-authors" aria-expanded="false">et al.</button></p>
+          <div class="links">
+          <span class="venue preprint">arXiv 2025</span>
+          <a href="https://arxiv.org/abs/2508.10874"><svg class="icon paper" aria-hidden="true"><use href="#icon-paper"/></svg>Paper</a>
+          <a href="https://github.com/TsinghuaC3I/SSRL"><svg class="icon code" aria-hidden="true"><use href="#icon-code"/></svg>Code</a>
+          <button class="cite" type="button" aria-haspopup="dialog" hidden><svg class="icon quote" aria-hidden="true"><use href="#icon-quote"/></svg>BibTeX</button>
+          </div>
+        </div>
+      </article>
+    </section>
+  </div>
+  </main>
+  <footer class="wrap">
+    <span>© 2026 Yu Fu</span>
+    <a href="#about">Back to top <svg class="icon up" aria-hidden="true"><use href="#icon-up"/></svg></a>
+  </footer>
+  <dialog id="citation" aria-labelledby="citation-title">
+    <form method="dialog"><h2 id="citation-title">BibTeX</h2><button aria-label="Close citation"><svg class="icon close" aria-hidden="true"><use href="#icon-close"/></svg></button></form>
+    <pre tabindex="0"></pre>
+    <div class="copy-row"><span role="status"></span><button id="copy" type="button"><svg class="icon copy" aria-hidden="true"><use href="#icon-copy"/></svg>Copy BibTeX</button></div>
+  </dialog>
+  <dialog id="photo" aria-label="Full portrait of Yu Fu">
+    <form method="dialog"><button aria-label="Close portrait"><svg class="icon close" aria-hidden="true"><use href="#icon-close"/></svg></button></form>
+    <img src="assets/yu-fu.jpg" alt="Yu Fu by the sea" width="1706" height="1279">
+  </dialog>
+</body>
+</html>

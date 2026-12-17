@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 116" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+ <radialGradient id="paper" cx=".25" cy=".12" r="1"><stop stop-color="#fff" stop-opacity=".66"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+ <pattern id="dots" patternUnits="userSpaceOnUse" x="5" y="3" width="8" height="8"><circle r=".66" cx="1" cy="1" fill="#7163b3" opacity=".2"/></pattern>
+</defs>
+<path fill="#eeedfd" d="M0 0h192v116H0z"/><path fill="url(#paper)" d="M0 0h192v116H0z"/><path fill="url(#dots)" d="M0 0h192v116H0z"/>
+<g stroke="#7163b3" stroke-width=".85"><ellipse cx="118" cy="58" rx="52" ry="21" opacity=".8" transform="rotate(0 118 58)"/>
+<ellipse cx="117.18" cy="59.89" rx="52" ry="21" opacity=".8" transform="rotate(11.33 117.18 59.89)"/>
+<ellipse cx="114.8" cy="61.64" rx="52" ry="21" opacity=".8" transform="rotate(21.82 114.8 61.64)"/>
+<ellipse cx="111.02" cy="63.12" rx="52" ry="21" opacity=".8" transform="rotate(30.7 111.02 63.12)"/>
+<ellipse cx="106.12" cy="64.22" rx="52" ry="21" opacity=".8" transform="rotate(37.29 106.12 64.22)"/>
+<ellipse cx="100.48" cy="64.85" rx="52" ry="21" opacity=".8" transform="rotate(41.12 100.48 64.85)"/>
+<ellipse cx="94.5" cy="64.98" rx="52" ry="21" opacity=".8" transform="rotate(41.9 94.5 64.98)"/>
+<ellipse cx="88.63" cy="64.6" rx="52" ry="21" opacity=".8" transform="rotate(39.57 88.63 64.6)"/>
+<ellipse cx="83.31" cy="63.72" rx="52" ry="21" opacity=".8" transform="rotate(34.31 83.31 63.72)"/>
+<ellipse cx="78.93" cy="62.42" rx="52" ry="21" opacity=".8" transform="rotate(26.51 78.93 62.42)"/>
+<ellipse cx="75.82" cy="60.79" rx="52" ry="21" opacity=".8" transform="rotate(16.73 75.82 60.79)"/>
+<ellipse cx="74.2" cy="58.95" rx="52" ry="21" opacity=".8" transform="rotate(5.72 74.2 58.95)"/>
+<ellipse cx="74.2" cy="57.05" rx="52" ry="21" opacity=".8" transform="rotate(-5.72 74.2 57.05)"/>
+<ellipse cx="75.82" cy="55.21" rx="52" ry="21" opacity=".8" transform="rotate(-16.73 75.82 55.21)"/>
+<ellipse cx="78.93" cy="53.58" rx="52" ry="21" opacity=".8" transform="rotate(-26.51 78.93 53.58)"/>
+<ellipse cx="83.31" cy="52.28" rx="52" ry="21" opacity=".8" transform="rotate(-34.31 83.31 52.28)"/>
+<ellipse cx="88.63" cy="51.4" rx="52" ry="21" opacity=".8" transform="rotate(-39.57 88.63 51.4)"/>
+<ellipse cx="94.5" cy="51.02" rx="52" ry="21" opacity=".8" transform="rotate(-41.9 94.5 51.02)"/>
+<ellipse cx="100.48" cy="51.15" rx="52" ry="21" opacity=".8" transform="rotate(-41.12 100.48 51.15)"/>
+<ellipse cx="106.12" cy="51.78" rx="52" ry="21" opacity=".8" transform="rotate(-37.29 106.12 51.78)"/>
+<ellipse cx="111.02" cy="52.88" rx="52" ry="21" opacity=".8" transform="rotate(-30.7 111.02 52.88)"/>
+<ellipse cx="114.8" cy="54.36" rx="52" ry="21" opacity=".8" transform="rotate(-21.82 114.8 54.36)"/>
+<ellipse cx="117.18" cy="56.11" rx="52" ry="21" opacity=".8" transform="rotate(-11.33 117.18 56.11)"/>
+<circle cx="95" cy="58" r="4" fill="#e88151" stroke="white" stroke-width="1"/></g>
+</svg>
