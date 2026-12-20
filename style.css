@@ -90,9 +90,8 @@ h1 { font-size:57px; line-height:1; margin:.15em 0 2px -.035em; letter-spacing:-
 h2 { font-size:35px; line-height:1.15; letter-spacing:-.032em; padding-bottom:12px }
 article { display:grid; grid-template-columns:160px minmax(0,1fr); column-gap:29px; align-items:center; border-top:1px solid var(--line); padding:22px 0 }
 .cover { justify-self:center; width:100px; border-radius:2px; overflow:hidden; box-shadow:0 0 0 1px #172e4a22,0 3px 10px #152a4316; transition:transform .2s ease,box-shadow .2s ease }
-.cover img { width:100%; height:auto }
+.cover img { width:100%; height:auto; aspect-ratio:453 / 640; object-fit:contain; background:#fff }
 .cover:hover { transform:translateY(-2px); box-shadow:0 0 0 1px #19599f38,0 6px 16px #152a4324 }
-#rewardbench .cover { width:min(100%, 118px) }
 [data-theme=dark] .cover { filter:brightness(.9) }
 h3 { font-size:18.5px; font-weight:630; line-height:1.38; letter-spacing:-.018em; text-wrap:pretty }
 .authors { color:var(--subtle); margin-top:8px; line-height:1.72; font-size:14.5px; letter-spacing:-.007em }
@@ -127,7 +126,6 @@ footer a { gap:5px; padding:7px 0 }
   h2 { font-size:30px }
   article { grid-template-columns:110px minmax(0,1fr); gap:18px; padding:22px 0 }
   .cover { width:87px }
-  #rewardbench .cover { width:100px }
   .authors { font-size:14px; line-height:1.6 }
   .references { font-size:13.5px; gap:3px 12px }
 }
@@ -139,9 +137,6 @@ footer a { gap:5px; padding:7px 0 }
   .authors { font-size:13.5px; margin-top:6px }
   .references { margin-top:7px; font-size:13px }
   .references a { min-height:26px }
-  #openmle .references { display:block }
-  #openmle .references a { margin-left:.55em }
-  #rewardbench .cover { width:100% }
   .contact { gap:6px }
   .contact a { width:34px; height:34px }
   .contact .icon { width:19px; height:19px }
