@@ -101,6 +101,8 @@ h3 { font-size:18.5px; font-weight:630; line-height:1.38; letter-spacing:-.018em
 .authors-toggle[aria-expanded=true] { margin-left:.5em; font-style:normal; font-size:.92em }
 .authors-toggle:hover { color:var(--link) }
 .references { margin-top:9px; flex-wrap:wrap; gap:2px 15px; color:var(--subtle); font-size:14px; line-height:1.68 }
+.references em { font-family:Times, "Times New Roman", serif; font-size:1.14em; color:#000 }
+[data-theme=dark] .references em { color:#fff }
 .references a { display:inline-flex; align-items:center; gap:2px; font-weight:540 }
 .references .icon { width:14px; height:14px; stroke-width:2 }
 footer { border-top:1px solid var(--line); padding:22px 0 30px; color:var(--subtle); font-size:13px }
